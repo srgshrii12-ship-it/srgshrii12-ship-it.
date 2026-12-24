@@ -1,4 +1,4 @@
-# sgrshrii12-ship-it
+# srgshrii12-ship-it
 # Hi 👋, I'm a Python Developer
 
 🌱 Currently learning Python and Data Structures & Algorithms.
